@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Diary</title>
+<style>
+body {
+  font-family: Arial;
+  background: #f0f4f8;
+  padding: 20px;
+}
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+}
+h1 { text-align: center; color: #315b91; }
+input, textarea, button {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border-radius: 8px;
+}
+input, textarea { border: 1px solid #ccc; }
+textarea { height: 120px; }
+button {
+  background: #315b91;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.entry {
+  background: #edf3fa;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 8px;
+}
+.delete { background: #c0392b; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>📖 My Personal Diary</h1>
+<input id="title" placeholder="Entry Title">
+<textarea id="content" placeholder="Write your thoughts..."></textarea>
+<button onclick="addEntry()">Save Diary</button>
+<h2>My Diary Entries</h2>
+<div id="entries"></div>
+</div>
+
+<script>
+let entries = JSON.parse(localStorage.getItem("diary")) || [];
+
+function showEntries() {
+  document.getElementById("entries").innerHTML = "";
+  entries.forEach((entry, index) => {
+    document.getElementById("entries").innerHTML += `
+      <div class="entry">
+        <h3>${entry.title}</h3>
+        <p>${entry.content}</p>
+        <small>${entry.date}</small>
+        <button class="delete" onclick="deleteEntry(${index})">Delete</button>
+      </div>`;
+  });
+}
+
+function addEntry() {
+  let title = document.getElementById("title").value;
+  let content = document.getElementById("content").value;
+  if (!title || !content) {
+    alert("Please write title and diary!");
+    return;
+  }
+  entries.unshift({
+    title, content,
+    date: new Date().toLocaleString()
+  });
+  localStorage.setItem("diary", JSON.stringify(entries));
+  document.getElementById("title").value = "";
+  document.getElementById("content").value = "";
+  showEntries();
+}
+
+function deleteEntry(index) {
+  entries.splice(index, 1);
+  localStorage.setItem("diary", JSON.stringify(entries));
+  showEntries();
+}
+showEntries();
+</script>
+</body>
+</html>
