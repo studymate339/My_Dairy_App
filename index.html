@@ -6,263 +6,205 @@
 <title>علم دوست | Ilm Dost</title>
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f7fb;
+color:#19334d;
+line-height:1.6;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f5f8fc;
-    color: #19334d;
+header{
+background:#123b60;
+color:white;
+padding:17px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:12px;
 }
 
-header {
-    background: #123b60;
-    color: white;
-    padding: 18px 7%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
+.logo{font-size:27px;font-weight:bold}
+
+nav{display:flex;gap:15px;align-items:center}
+
+nav a{color:white;text-decoration:none}
+
+.lang{
+background:white;
+color:#123b60;
+border:0;
+padding:9px 15px;
+border-radius:7px;
+cursor:pointer;
 }
 
-.logo {
-    font-size: 27px;
-    font-weight: bold;
+.hero{
+background:linear-gradient(135deg,#123b60,#2877a5);
+color:white;
+text-align:center;
+padding:60px 15px;
 }
 
-.logo small {
-    display: block;
-    font-size: 12px;
-    letter-spacing: 2px;
+.hero h1{font-size:34px;margin-bottom:12px}
+
+.hero p{margin-bottom:20px}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:35px 18px;
 }
 
-nav {
-    display: flex;
-    gap: 20px;
-    align-items: center;
+.heading{
+text-align:center;
+font-size:27px;
+margin-bottom:10px;
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 15px;
+.subheading{
+text-align:center;
+color:#718096;
+margin-bottom:25px;
 }
 
-.lang-btn {
-    padding: 9px 15px;
-    background: white;
-    color: #123b60;
-    border: none;
-    border-radius: 7px;
-    cursor: pointer;
+.categories{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
 }
 
-.hero {
-    background: linear-gradient(135deg, #123b60, #2877a5);
-    color: white;
-    text-align: center;
-    padding: 75px 20px;
+.category{
+background:white;
+padding:22px 10px;
+border:1px solid #e2e8f0;
+border-radius:12px;
+text-align:center;
+cursor:pointer;
 }
 
-.hero h1 {
-    font-size: 38px;
-    margin-bottom: 15px;
+.category:hover{border-color:#2877a5}
+
+.emoji{font-size:32px}
+
+.category p{
+font-size:13px;
+color:#718096;
 }
 
-.hero p {
-    font-size: 17px;
-    line-height: 1.8;
-    margin-bottom: 25px;
+.panel{
+background:white;
+border:1px solid #e2e8f0;
+border-radius:14px;
+padding:23px;
+margin-top:30px;
 }
 
-.search {
-    max-width: 550px;
-    margin: auto;
-    display: flex;
-    background: white;
-    border-radius: 10px;
-    overflow: hidden;
+.panel h2{
+text-align:center;
+margin-bottom:8px;
 }
 
-.search input {
-    flex: 1;
-    padding: 16px;
-    border: none;
-    outline: none;
-    font-size: 15px;
-    min-width: 0;
+.form-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:16px;
+margin-top:22px;
 }
 
-.search button {
-    padding: 14px 22px;
-    border: none;
-    background: #f2a93b;
-    color: #18334d;
-    font-weight: bold;
-    cursor: pointer;
+.field{
+display:flex;
+flex-direction:column;
+gap:7px;
 }
 
-.container {
-    max-width: 1150px;
-    margin: auto;
-    padding: 45px 20px;
+.field label{font-weight:bold}
+
+select{
+padding:13px;
+border:1px solid #cbd5e0;
+border-radius:8px;
+background:white;
+color:#19334d;
+width:100%;
+font-size:15px;
 }
 
-.section-title {
-    text-align: center;
-    font-size: 27px;
-    margin-bottom: 28px;
+.search-btn{
+width:100%;
+padding:14px;
+margin-top:22px;
+background:#123b60;
+color:white;
+border:0;
+border-radius:8px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
 }
 
-.categories {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 18px;
-    margin-bottom: 45px;
+.results{
+margin-top:20px;
+display:grid;
+gap:12px;
 }
 
-.category {
-    background: white;
-    border-radius: 13px;
-    padding: 25px 12px;
-    text-align: center;
-    cursor: pointer;
-    border: 2px solid transparent;
-    transition: 0.2s;
+.paper{
+background:#f0f7ff;
+border:1px solid #cbdff4;
+padding:17px;
+border-radius:10px;
 }
 
-.category:hover,
-.category.active {
-    border-color: #2877a5;
-    transform: translateY(-3px);
+.paper h3{margin-bottom:8px}
+
+.paper a{
+display:inline-block;
+background:#123b60;
+color:white;
+text-decoration:none;
+padding:9px 15px;
+border-radius:7px;
+margin-top:10px;
+margin-inline-end:7px;
 }
 
-.category .emoji {
-    font-size: 34px;
-    margin-bottom: 12px;
+.paper a.download{background:#18734b}
+
+.message{
+background:#fff7e6;
+border:1px solid #f3d99b;
+padding:18px;
+border-radius:9px;
+text-align:center;
 }
 
-.category h3 {
-    font-size: 17px;
-    margin-bottom: 7px;
+.notice{
+margin-top:20px;
+background:#edf5fc;
+padding:15px;
+border-radius:9px;
+text-align:center;
+font-size:13px;
 }
 
-.category p {
-    color: #718096;
-    font-size: 13px;
+footer{
+background:#123b60;
+color:white;
+text-align:center;
+padding:27px;
+margin-top:35px;
 }
 
-.materials {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.card {
-    background: white;
-    padding: 23px;
-    border-radius: 13px;
-    border: 1px solid #e2e8f0;
-}
-
-.card .file-icon {
-    font-size: 34px;
-    margin-bottom: 12px;
-}
-
-.card h3 {
-    font-size: 18px;
-    margin-bottom: 10px;
-}
-
-.card p {
-    color: #718096;
-    font-size: 14px;
-    line-height: 1.7;
-    margin-bottom: 15px;
-}
-
-.tag {
-    display: inline-block;
-    background: #e5f3eb;
-    color: #23764b;
-    padding: 5px 11px;
-    border-radius: 20px;
-    font-size: 12px;
-    margin-bottom: 15px;
-}
-
-.card button {
-    width: 100%;
-    padding: 11px;
-    background: #123b60;
-    color: white;
-    border: none;
-    border-radius: 7px;
-    cursor: not-allowed;
-    opacity: 0.75;
-}
-
-.empty {
-    text-align: center;
-    padding: 30px;
-    color: #718096;
-    display: none;
-}
-
-.notice {
-    margin-top: 35px;
-    padding: 18px;
-    border-radius: 10px;
-    background: #fff6df;
-    color: #76551a;
-    text-align: center;
-    line-height: 1.8;
-}
-
-footer {
-    background: #123b60;
-    color: white;
-    text-align: center;
-    padding: 27px 15px;
-    line-height: 2;
-}
-
-@media(max-width: 750px) {
-    .categories {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .materials {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .hero h1 {
-        font-size: 28px;
-    }
-
-    nav {
-        gap: 12px;
-        flex-wrap: wrap;
-    }
-}
-
-@media(max-width: 480px) {
-    .materials {
-        grid-template-columns: 1fr;
-    }
-
-    header {
-        padding: 16px 5%;
-    }
-
-    .hero {
-        padding: 55px 15px;
-    }
+@media(max-width:700px){
+.categories{grid-template-columns:repeat(2,1fr)}
+.form-grid{grid-template-columns:1fr}
+.hero h1{font-size:27px}
+header{padding:15px 5%}
+nav{gap:10px;flex-wrap:wrap}
+.panel{padding:16px}
 }
 </style>
 </head>
@@ -270,210 +212,373 @@ footer {
 <body>
 
 <header>
-    <div class="logo">
-        <span data-ur="علم دوست" data-en="Ilm Dost">علم دوست</span>
-        <small>ILM DOST</small>
-    </div>
 
-    <nav>
-        <a href="#home" data-ur="ہوم" data-en="Home">ہوم</a>
-        <a href="#categories" data-ur="شعبے" data-en="Categories">شعبے</a>
-        <a href="#materials" data-ur="تعلیمی مواد" data-en="Materials">تعلیمی مواد</a>
-        <button class="lang-btn" id="langBtn">English</button>
-    </nav>
+<div class="logo">
+<span data-ur="علم دوست" data-en="Ilm Dost">علم دوست</span>
+</div>
+
+<nav>
+<a href="#home" data-ur="ہوم" data-en="Home">ہوم</a>
+<a href="#categories" data-ur="شعبے" data-en="Categories">شعبے</a>
+<a href="#pastpapers" data-ur="گزشتہ پرچے" data-en="Past Papers">گزشتہ پرچے</a>
+<button class="lang" id="languageBtn">English</button>
+</nav>
+
 </header>
 
 <section class="hero" id="home">
-    <h1 data-ur="علم حاصل کریں، مفت سیکھیں!" data-en="Learn More. Learn for Free!">
-        علم حاصل کریں، مفت سیکھیں!
-    </h1>
 
-    <p data-ur="کتابیں، نوٹس، گزشتہ پرچے اور تمام تعلیمی مواد ایک ہی جگہ۔"
-       data-en="Books, notes, past papers and educational resources in one place.">
-       کتابیں، نوٹس، گزشتہ پرچے اور تمام تعلیمی مواد ایک ہی جگہ۔
-    </p>
+<h1 data-ur="علم حاصل کریں، مفت سیکھیں!"
+data-en="Learn More. Learn for Free!">
+علم حاصل کریں، مفت سیکھیں!
+</h1>
 
-    <div class="search">
-        <input type="text" id="searchInput"
-        placeholder="اپنی مطلوبہ کتاب یا نوٹس تلاش کریں...">
-        <button id="searchBtn" data-ur="تلاش کریں" data-en="Search">تلاش کریں</button>
-    </div>
+<p data-ur="کتابیں، نوٹس اور امتحانی پرچے ایک ہی جگہ۔"
+data-en="Books, Notes and Past Papers in One Place.">
+کتابیں، نوٹس اور امتحانی پرچے ایک ہی جگہ۔
+</p>
+
 </section>
 
 <main class="container">
 
-    <h2 class="section-title" id="categories"
-        data-ur="تعلیمی شعبے" data-en="Study Categories">
-        تعلیمی شعبے
-    </h2>
+<h2 class="heading" id="categories"
+data-ur="تعلیمی شعبے" data-en="Study Categories">
+تعلیمی شعبے
+</h2>
 
-    <div class="categories">
+<p class="subheading"
+data-ur="اپنی ضرورت کے مطابق مواد منتخب کریں۔"
+data-en="Choose your required study material.">
+اپنی ضرورت کے مطابق مواد منتخب کریں۔
+</p>
 
-        <div class="category active" data-filter="all">
-            <div class="emoji">📚</div>
-            <h3 data-ur="تمام مواد" data-en="All Materials">تمام مواد</h3>
-            <p data-ur="تمام تعلیمی وسائل" data-en="All resources">تمام تعلیمی وسائل</p>
-        </div>
+<div class="categories">
 
-        <div class="category" data-filter="books">
-            <div class="emoji">📖</div>
-            <h3 data-ur="کتابیں" data-en="Books">کتابیں</h3>
-            <p data-ur="مختلف تعلیمی کتابیں" data-en="Study books">مختلف تعلیمی کتابیں</p>
-        </div>
+<div class="category">
+<div class="emoji">📚</div>
+<h3 data-ur="کتابیں" data-en="Books">کتابیں</h3>
+<p data-ur="تعلیمی کتابیں" data-en="Study Books">تعلیمی کتابیں</p>
+</div>
 
-        <div class="category" data-filter="notes">
-            <div class="emoji">📝</div>
-            <h3 data-ur="نوٹس" data-en="Notes">نوٹس</h3>
-            <p data-ur="مضامین کے نوٹس" data-en="Subject notes">مضامین کے نوٹس</p>
-        </div>
+<div class="category">
+<div class="emoji">📝</div>
+<h3 data-ur="نوٹس" data-en="Notes">نوٹس</h3>
+<p data-ur="مضامین کے نوٹس" data-en="Subject Notes">مضامین کے نوٹس</p>
+</div>
 
-        <div class="category" data-filter="papers">
-            <div class="emoji">📄</div>
-            <h3 data-ur="گزشتہ پرچے" data-en="Past Papers">گزشتہ پرچے</h3>
-            <p data-ur="امتحانی تیاری" data-en="Exam preparation">امتحانی تیاری</p>
-        </div>
+<div class="category" onclick="document.getElementById('pastpapers').scrollIntoView({behavior:'smooth'})">
+<div class="emoji">📄</div>
+<h3 data-ur="گزشتہ پرچے" data-en="Past Papers">گزشتہ پرچے</h3>
+<p data-ur="سالانہ امتحانی پرچے" data-en="Annual Papers">سالانہ امتحانی پرچے</p>
+</div>
 
-    </div>
+<div class="category">
+<div class="emoji">🎓</div>
+<h3 data-ur="اسائنمنٹس" data-en="Assignments">اسائنمنٹس</h3>
+<p data-ur="تعلیمی رہنمائی" data-en="Study Guidance">تعلیمی رہنمائی</p>
+</div>
 
-    <h2 class="section-title" id="materials"
-        data-ur="تعلیمی مواد" data-en="Study Materials">
-        تعلیمی مواد
-    </h2>
+</div>
 
-    <div class="materials" id="materialsList">
+<section class="panel" id="pastpapers">
 
-        <div class="card" data-category="books">
-            <div class="file-icon">📚</div>
-            <span class="tag" data-ur="کتاب" data-en="Book">کتاب</span>
-            <h3 data-ur="سائنس کی کتابیں" data-en="Science Books">سائنس کی کتابیں</h3>
-            <p data-ur="طلبہ کے لیے سائنس کی تعلیمی کتابیں۔"
-               data-en="Educational science books for students.">
-               طلبہ کے لیے سائنس کی تعلیمی کتابیں۔
-            </p>
-            <button disabled data-ur="جلد دستیاب ہوگا" data-en="Coming Soon">
-                جلد دستیاب ہوگا
-            </button>
-        </div>
+<h2 data-ur="پنجاب بورڈز کے گزشتہ پرچے"
+data-en="Punjab Boards Past Papers">
+پنجاب بورڈز کے گزشتہ پرچے
+</h2>
 
-        <div class="card" data-category="notes">
-            <div class="file-icon">📝</div>
-            <span class="tag" data-ur="نوٹس" data-en="Notes">نوٹس</span>
-            <h3 data-ur="ریاضی کے نوٹس" data-en="Mathematics Notes">ریاضی کے نوٹس</h3>
-            <p data-ur="ریاضی کے اہم موضوعات اور مختصر نوٹس۔"
-               data-en="Important topics and short mathematics notes.">
-               ریاضی کے اہم موضوعات اور مختصر نوٹس۔
-            </p>
-            <button disabled data-ur="جلد دستیاب ہوگا" data-en="Coming Soon">
-                جلد دستیاب ہوگا
-            </button>
-        </div>
+<p class="subheading"
+data-ur="اپنی جماعت، بورڈ، سال اور مضمون منتخب کریں۔"
+data-en="Select your class, board, year and subject.">
+اپنی جماعت، بورڈ، سال اور مضمون منتخب کریں۔
+</p>
 
-        <div class="card" data-category="papers">
-            <div class="file-icon">📄</div>
-            <span class="tag" data-ur="گزشتہ پرچے" data-en="Past Papers">گزشتہ پرچے</span>
-            <h3 data-ur="امتحانی پرچے" data-en="Exam Papers">امتحانی پرچے</h3>
-            <p data-ur="امتحان کی تیاری کے لیے گزشتہ سوالیہ پرچے۔"
-               data-en="Previous question papers for exam preparation.">
-               امتحان کی تیاری کے لیے گزشتہ سوالیہ پرچے۔
-            </p>
-            <button disabled data-ur="جلد دستیاب ہوگا" data-en="Coming Soon">
-                جلد دستیاب ہوگا
-            </button>
-        </div>
+<div class="form-grid">
 
-    </div>
+<div class="field">
+<label data-ur="تعلیمی سطح" data-en="Education Level">تعلیمی سطح</label>
+<select id="level"></select>
+</div>
 
-    <div class="empty" id="emptyMessage">
-        <h3 data-ur="کوئی مواد نہیں ملا!" data-en="No materials found!">
-            کوئی مواد نہیں ملا!
-        </h3>
-    </div>
+<div class="field">
+<label data-ur="جماعت" data-en="Class">جماعت</label>
+<select id="className"></select>
+</div>
 
-    <div class="notice"
-         data-ur="علم دوست پر نیا تعلیمی مواد شامل کیا جا رہا ہے۔ بہت جلد مزید کتابیں، نوٹس اور PDF دستیاب ہوں گی۔"
-         data-en="New study resources are being added to Ilm Dost. More books, notes and PDFs will be available soon.">
-        علم دوست پر نیا تعلیمی مواد شامل کیا جا رہا ہے۔ بہت جلد مزید کتابیں، نوٹس اور PDF دستیاب ہوں گی۔
-    </div>
+<div class="field">
+<label data-ur="تعلیمی بورڈ" data-en="Board">تعلیمی بورڈ</label>
+<select id="board"></select>
+</div>
+
+<div class="field">
+<label data-ur="سال" data-en="Year">سال</label>
+<select id="year"></select>
+</div>
+
+<div class="field">
+<label data-ur="مضمون" data-en="Subject">مضمون</label>
+<select id="subject"></select>
+</div>
+
+</div>
+
+<button class="search-btn" id="searchBtn"
+data-ur="پرچے تلاش کریں" data-en="Search Papers">
+پرچے تلاش کریں
+</button>
+
+<div class="results" id="results"></div>
+
+<div class="notice"
+data-ur="یہاں تصدیق شدہ تعلیمی پرچے شامل کیے جائیں گے۔"
+data-en="Verified educational papers will be added here.">
+یہاں تصدیق شدہ تعلیمی پرچے شامل کیے جائیں گے۔
+</div>
+
+</section>
 
 </main>
 
 <footer>
-    <h2>علم دوست | Ilm Dost</h2>
-    <p data-ur="علم سب کے لیے، تعلیم مفت سب کے لیے!"
-       data-en="Knowledge for everyone, free education for all!">
-       علم سب کے لیے، تعلیم مفت سب کے لیے!
-    </p>
-    <p>© 2026 Ilm Dost. All Rights Reserved.</p>
+<h2>علم دوست | Ilm Dost</h2>
+<p data-ur="علم سب کے لیے، تعلیم مفت سب کے لیے!"
+data-en="Knowledge for Everyone, Free Education for All!">
+علم سب کے لیے، تعلیم مفت سب کے لیے!
+</p>
+<p>© 2026 Ilm Dost</p>
 </footer>
 
 <script>
-let currentLanguage = "ur";
-let currentFilter = "all";
 
-const searchInput = document.getElementById("searchInput");
-const cards = document.querySelectorAll(".card");
-const categories = document.querySelectorAll(".category");
+// ALL NINE PUNJAB BOARDS
 
-function filterMaterials() {
-    const query = searchInput.value.toLowerCase().trim();
-    let visible = 0;
+const boards = [
+["lahore","لاہور بورڈ","BISE Lahore"],
+["gujranwala","گوجرانوالہ بورڈ","BISE Gujranwala"],
+["rawalpindi","راولپنڈی بورڈ","BISE Rawalpindi"],
+["multan","ملتان بورڈ","BISE Multan"],
+["faisalabad","فیصل آباد بورڈ","BISE Faisalabad"],
+["sargodha","سرگودھا بورڈ","BISE Sargodha"],
+["bahawalpur","بہاولپور بورڈ","BISE Bahawalpur"],
+["dgkhan","ڈیرہ غازی خان بورڈ","BISE D.G. Khan"],
+["sahiwal","ساہیوال بورڈ","BISE Sahiwal"]
+];
 
-    cards.forEach(card => {
-        const matchesCategory =
-            currentFilter === "all" ||
-            card.dataset.category === currentFilter;
+// YEARS
 
-        const matchesSearch =
-            card.innerText.toLowerCase().includes(query);
+const years = ["2025","2024","2023","2022","2021"];
 
-        const show = matchesCategory && matchesSearch;
-        card.style.display = show ? "block" : "none";
+// SUBJECTS
 
-        if (show) visible++;
-    });
+const subjects = {
+matric:[
+["english","انگریزی","English"],
+["urdu","اردو","Urdu"],
+["mathematics","ریاضی","Mathematics"],
+["physics","طبیعیات","Physics"],
+["chemistry","کیمیا","Chemistry"],
+["biology","حیاتیات","Biology"],
+["computer","کمپیوٹر سائنس","Computer Science"],
+["islamiat","اسلامیات","Islamiat"],
+["pakistan-studies","مطالعہ پاکستان","Pakistan Studies"],
+["general-science","جنرل سائنس","General Science"]
+],
 
-    document.getElementById("emptyMessage").style.display =
-        visible === 0 ? "block" : "none";
+intermediate:[
+["english","انگریزی","English"],
+["urdu","اردو","Urdu"],
+["mathematics","ریاضی","Mathematics"],
+["physics","طبیعیات","Physics"],
+["chemistry","کیمیا","Chemistry"],
+["biology","حیاتیات","Biology"],
+["computer","کمپیوٹر سائنس","Computer Science"],
+["islamiat","اسلامیات","Islamiat"],
+["pakistan-studies","مطالعہ پاکستان","Pakistan Studies"],
+["statistics","شماریات","Statistics"],
+["economics","معاشیات","Economics"],
+["education","تعلیم","Education"],
+["civics","شہریات","Civics"]
+]
+};
+
+// ADD REAL PDF FILES HERE WHEN UPLOADED
+
+const papers = [
+
+/*
+EXAMPLE:
+
+{
+level:"matric",
+className:"9",
+board:"lahore",
+year:"2025",
+subject:"english",
+title:"English Annual Paper 2025",
+file:"Papers/lahore/Class_9/2025/english.pdf"
 }
 
-categories.forEach(category => {
-    category.addEventListener("click", () => {
-        categories.forEach(c => c.classList.remove("active"));
-        category.classList.add("active");
+Add only verified PDF files.
+*/
 
-        currentFilter = category.dataset.filter;
-        filterMaterials();
-    });
+];
+
+// LANGUAGE
+
+let language = "ur";
+
+function fillSelect(id,items,selected){
+
+const select = document.getElementById(id);
+select.innerHTML = "";
+
+items.forEach(item=>{
+const option = document.createElement("option");
+option.value = item.value;
+option.textContent = item.label;
+select.appendChild(option);
 });
 
-searchInput.addEventListener("input", filterMaterials);
+if(selected && items.some(x=>x.value===selected)){
+select.value = selected;
+}
 
-document.getElementById("searchBtn").addEventListener("click", filterMaterials);
+}
 
-document.getElementById("langBtn").addEventListener("click", () => {
-    currentLanguage = currentLanguage === "ur" ? "en" : "ur";
+function updateOptions(){
 
-    document.querySelectorAll("[data-ur][data-en]").forEach(element => {
-        element.textContent = element.dataset[currentLanguage];
-    });
+const oldClass = document.getElementById("className").value;
+const oldBoard = document.getElementById("board").value;
+const oldYear = document.getElementById("year").value;
+const oldSubject = document.getElementById("subject").value;
 
-    document.documentElement.lang = currentLanguage;
-    document.documentElement.dir =
-        currentLanguage === "ur" ? "rtl" : "ltr";
+fillSelect("level",[
+{value:"matric",label:language==="ur"?"میٹرک":"Matric"},
+{value:"intermediate",label:language==="ur"?"انٹرمیڈیٹ":"Intermediate"}
+],document.getElementById("level").value || "matric");
 
-    searchInput.placeholder =
-        currentLanguage === "ur"
-        ? "اپنی مطلوبہ کتاب یا نوٹس تلاش کریں..."
-        : "Search for books or notes...";
+const level = document.getElementById("level").value;
 
-    document.getElementById("langBtn").textContent =
-        currentLanguage === "ur" ? "English" : "اردو";
+const classList = level==="matric" ? [
+{value:"9",label:language==="ur"?"نویں جماعت":"Class 9"},
+{value:"10",label:language==="ur"?"دسویں جماعت":"Class 10"}
+] : [
+{value:"11",label:language==="ur"?"گیارہویں جماعت":"Class 11"},
+{value:"12",label:language==="ur"?"بارہویں جماعت":"Class 12"}
+];
 
-    filterMaterials();
+fillSelect("className",classList,oldClass);
+
+fillSelect("board",boards.map(b=>({
+value:b[0],label:b[language==="ur"?1:2]
+})),oldBoard || "lahore");
+
+fillSelect("year",years.map(y=>({
+value:y,label:y
+})),oldYear || "2025");
+
+fillSelect("subject",subjects[level].map(s=>({
+value:s[0],label:s[language==="ur"?1:2]
+})),oldSubject);
+
+}
+
+// SEARCH PAPERS
+
+document.getElementById("searchBtn").addEventListener("click",()=>{
+
+const level=document.getElementById("level").value;
+const className=document.getElementById("className").value;
+const board=document.getElementById("board").value;
+const year=document.getElementById("year").value;
+const subject=document.getElementById("subject").value;
+
+const matches = papers.filter(p=>
+p.level===level &&
+p.className===className &&
+p.board===board &&
+p.year===year &&
+p.subject===subject
+);
+
+const results=document.getElementById("results");
+results.innerHTML="";
+
+if(matches.length===0){
+
+results.innerHTML=`
+<div class="message">
+<h3>${language==="ur"?"پرچہ ابھی دستیاب نہیں":"Paper Not Available Yet"}</h3>
+<p>${language==="ur"?
+"اس انتخاب کا اصل PDF پرچہ اپ لوڈ ہونا ابھی باقی ہے۔":
+"The original PDF for this selection has not been uploaded yet."}
+</p>
+</div>`;
+
+return;
+}
+
+matches.forEach(p=>{
+
+const card=document.createElement("div");
+card.className="paper";
+
+const title=document.createElement("h3");
+title.textContent=p.title;
+
+const link=document.createElement("a");
+link.href=p.file;
+link.target="_blank";
+link.rel="noopener noreferrer";
+link.textContent=language==="ur"?"پرچہ کھولیں":"Open Paper";
+
+const download=document.createElement("a");
+download.href=p.file;
+download.download="";
+download.className="download";
+download.textContent=language==="ur"?"ڈاؤن لوڈ کریں":"Download";
+
+card.append(title,link,download);
+results.appendChild(card);
+
 });
+
+});
+
+// CLASS CHANGE
+
+document.getElementById("level").addEventListener("change",()=>{
+updateOptions();
+document.getElementById("results").innerHTML="";
+});
+
+// LANGUAGE CHANGE
+
+document.getElementById("languageBtn").addEventListener("click",()=>{
+
+language=language==="ur"?"en":"ur";
+
+document.documentElement.lang=language;
+document.documentElement.dir=language==="ur"?"rtl":"ltr";
+
+document.querySelectorAll("[data-ur][data-en]").forEach(el=>{
+el.textContent=el.getAttribute("data-"+language);
+});
+
+document.getElementById("languageBtn").textContent=
+language==="ur"?"English":"اردو";
+
+updateOptions();
+document.getElementById("results").innerHTML="";
+
+});
+
+// START
+
+updateOptions();
+
 </script>
 
-.
-    
 </body>
 </html>
